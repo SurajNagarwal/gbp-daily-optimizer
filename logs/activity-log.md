@@ -16,3 +16,5 @@
 - Post 1 (free audit) approved and live. Post 2 (package list) published with WhatsApp "Learn more" button.
 - "Call now" button unavailable while the phone is not approved.
 - Client package guides created in Google Drive folder "Elite Conversion Agency" (copies in packages/).
+- Phone appeal submitted via Google's India Phone Number Appeal form. Case ID 0-8196000042014 (replies go to sngchartlab@gmail.com).
+- Investigation: number also appears on old Trustpilot listing (Success Funnels by Suraj, Mangol Puri 110083), a LinkedIn IT-recruiting job post, and a public Scribd document. No other Google Maps listing uses it.
