@@ -8,3 +8,8 @@
 - Post published: free local visibility audit (Rohini, Pitampura, Shalimar Bagh, Paschim Vihar) - pending review.
 - Issue: phone 087504 97458 and SMS chat link show "Not approved" (misrepresentation policy). Not resubmitted.
 - Issue: profile postcode is 110083; Rohini Sector 21 is normally 110086 (Maps shows 110086). Owner to confirm.
+
+## 2026-12-12 (follow-up)
+- Categories approved and live (Internet marketing service, Marketing consultant).
+- Pincode corrected 110083 -> 110086 (matches Maps for Rohini Sector 21).
+- Phone still "Not approved"; plan: wait for description approval, retry once, then support appeal with proof.
