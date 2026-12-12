@@ -18,3 +18,5 @@
 - Client package guides created in Google Drive folder "Elite Conversion Agency" (copies in packages/).
 - Phone appeal submitted via Google's India Phone Number Appeal form. Case ID 0-8196000042014 (replies go to sngchartlab@gmail.com).
 - Investigation: number also appears on old Trustpilot listing (Success Funnels by Suraj, Mangol Puri 110083), a LinkedIn IT-recruiting job post, and a public Scribd document. No other Google Maps listing uses it.
+- Main owner account surajnagarwal1@gmail.com signed in to the built-in browser; Drive folder shared with it (editor).
+- Trustpilot business profile updated: name "AI & Digital Marketing Agency by Suraj Nagarwal", address Plot No-121, 2nd Floor, Pocket 5, Rohini Sector 21, 110086, new description, primary category Online Marketing Agency + Marketing Agency.
