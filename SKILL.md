@@ -35,7 +35,9 @@ change the values.
    - Sat: Meta ads tip for local businesses
    - Sun: behind the scenes / founder note
    Use one primary keyword from `keywords` and one locality from `areas` in each post.
-   No phone numbers, no URLs in the text, no ALL CAPS, no fake claims or invented numbers.
+   No phone numbers or URLs in the text (Google rejects them), no ALL CAPS, no fake claims or invented numbers.
+   End with "Tap the button to message us on WhatsApp." and add a "Learn more" button linking to the
+   `whatsapp` value in the config (use "Call now" only if it appears, i.e. the phone is approved).
 4. **Answer Q&A** if new questions exist, using only facts from the config.
 5. **Log** the run in `logs/activity-log.md`: date, post topic, reviews replied, issues found.
 

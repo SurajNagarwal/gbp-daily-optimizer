@@ -13,3 +13,6 @@
 - Categories approved and live (Internet marketing service, Marketing consultant).
 - Pincode corrected 110083 -> 110086 (matches Maps for Rohini Sector 21).
 - Phone still "Not approved"; plan: wait for description approval, retry once, then support appeal with proof.
+- Post 1 (free audit) approved and live. Post 2 (package list) published with WhatsApp "Learn more" button.
+- "Call now" button unavailable while the phone is not approved.
+- Client package guides created in Google Drive folder "Elite Conversion Agency" (copies in packages/).
