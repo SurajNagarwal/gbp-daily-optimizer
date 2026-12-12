@@ -63,6 +63,8 @@ change the values.
 - Never write, buy, swap or incentivise reviews. Review requests go only to real customers.
 - Never keyword-stuff the name, posts or replies.
 - Stop and report if Google shows any policy warning.
+- Do NOT change the owner's social media (Facebook, Instagram, LinkedIn, YouTube) until the owner says the
+  Google Business Profile has started bringing paying clients. Reading them is fine; editing is not.
 
 ## Output of each run
 
