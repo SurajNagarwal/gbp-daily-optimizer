@@ -29,6 +29,7 @@ def doc(title, tagline, price, who, problem, deliverables, process, need, timeli
 <h2>Who this is for</h2><p>{who}</p>
 <h2>The problem we solve</h2><p>{problem}</p>
 <h2>What you get every month</h2>{table(deliverables)}
+{EXTRA.get(title, '')}
 <h2>How it works</h2><ol>{''.join(f'<li>{p}</li>' for p in process)}</ol>
 <h2>What we need from you</h2><ul>{''.join(f'<li>{n}</li>' for n in need)}</ul>
 <h2>What to expect, month by month</h2>{table(timeline, ('When', 'What usually happens'))}
@@ -39,6 +40,59 @@ def doc(title, tagline, price, who, problem, deliverables, process, need, timeli
 {CONTACT}
 </body></html>"""
 
+
+
+APPROACH = """<h2>Our approach: same standard, tailored plan</h2>
+<p>Every business is different, so the <b>plan</b> is made for you: which services to highlight, which areas and searches to target, what offers and content will work for your customers. What stays the <b>same for every client</b> is the price, the list of deliverables, the quality checks and the monthly report, so you always know exactly what you are paying for.</p>
+<table border='1' cellpadding='6' style='border-collapse:collapse'><tr><td>Fixed for every client</td><td>Tailored to your business</td></tr>
+<tr><td>Monthly price and minimum term</td><td>Keywords, areas and searches we target</td></tr>
+<tr><td>Number of posts, reels, campaigns and listings</td><td>Content topics, offers and creative style</td></tr>
+<tr><td>Weekly and monthly routine, quality checks</td><td>Which competitors we benchmark against</td></tr>
+<tr><td>Monthly report format and review rules</td><td>Ad audience, budget split and landing page message</td></tr></table>
+<ol><li><b>Audit</b> - we study your profile, competitors and what customers search in your area.</li>
+<li><b>Plan</b> - a 30-day plan written for your business, approved by you.</li>
+<li><b>Build</b> - we set everything up properly in week 1.</li>
+<li><b>Grow</b> - weekly work, monthly report, and we improve what is working.</li></ol>"""
+
+def why(rows, compare, note):
+    t = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in rows)
+    c = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in compare)
+    return (f"<h2>Why this price</h2><p>{note}</p>"
+            f"<h3>Work that goes into your account every month</h3><table border='1' cellpadding='6' style='border-collapse:collapse'><tr><td>Task</td><td>Time per month (approx.)</td></tr>{t}</table>"
+            f"<h3>What the same work would cost you otherwise</h3><table border='1' cellpadding='6' style='border-collapse:collapse'><tr><td>Option</td><td>Typical cost in Delhi</td></tr>{c}</table>" + APPROACH)
+
+EXTRA = {
+ "Local Visibility Package - Google Business Profile and Local SEO": why(
+  [("Profile optimisation, services and Q&amp;A upkeep", "3-4 hours"), ("8 Google posts written and published", "4 hours"),
+   ("Review replies and review system", "2-3 hours"), ("Directory listings and consistency checks", "3 hours (month 1: 6+)"),
+   ("Ranking checks for 10 searches and monthly report", "3 hours")],
+  [("Doing it yourself", "10-15 hours of your time every month"), ("Freelancer for local SEO", "Rs 8,000 - 15,000/month, usually without reporting"),
+   ("Ranking tools alone", "Rs 2,000 - 5,000/month in software")],
+  "About 15-18 hours of specialist work a month for Rs 7,999 - roughly Rs 450-530 an hour. One extra customer a week from Google usually pays for the whole month."),
+ "Social Growth Package - Instagram and Facebook": why(
+  [("Content calendar and strategy", "3 hours"), ("12 designed posts", "10-12 hours"), ("4 reels edited", "8 hours"),
+   ("Captions, hashtags, scheduling", "4 hours"), ("Comments, DMs, Google posts", "4 hours"), ("Monthly report", "2 hours")],
+  [("Hiring a social media executive", "Rs 18,000 - 30,000/month salary, plus training and tools"),
+   ("Separate designer + video editor", "Rs 10,000 - 20,000/month"), ("Typical Delhi starter agency plan", "Rs 10,000 - 25,000/month")],
+  "Over 30 hours of design, video and writing every month for Rs 14,999 - less than one junior employee, with a designer, editor and strategist included."),
+ "Lead Engine Package - Social Media plus Meta Ads": why(
+  [("Everything in Social Growth (more content)", "35-40 hours"), ("Google profile work", "15 hours"),
+   ("Ad setup, audiences, lead forms", "6 hours (month 1: 12+)"), ("Ad creatives and testing", "6 hours"),
+   ("Weekly optimisation and updates", "6 hours"), ("Lead report", "2 hours")],
+  [("Social media executive + ads specialist", "Rs 45,000 - 70,000/month combined"),
+   ("Growth agency plans in India", "Rs 40,000 - 90,000/month"), ("Boosting posts yourself", "Money spent on likes, not leads")],
+  "About 70 hours of work a month across Google, social media and ads for Rs 27,999. The goal is a known cost per lead, so you can see exactly what each enquiry costs."),
+ "Elite Conversion Package - Complete Growth Plan": why(
+  [("Everything in Lead Engine (more content, more campaigns)", "80+ hours"), ("Landing page build and monthly improvement", "8-10 hours"),
+   ("WhatsApp follow-up system", "4 hours"), ("Funnel tracking and strategy call", "4 hours")],
+  [("Small in-house team (marketer, designer, ads person)", "Rs 75,000 - 1,20,000/month"),
+   ("Advanced agency plans in India", "Rs 90,000 - 1,80,000/month"), ("Separate freelancers", "Hard to coordinate; nobody owns the result")],
+  "About 100 hours of work a month and one accountable team for the whole path from first view to enquiry, for Rs 49,000."),
+ "Custom and Enterprise Plans": why(
+  [("Multi-location Google profiles", "Per location"), ("Content, ads and automation across channels", "Scoped per brand"), ("Weekly reporting and reviews", "Weekly")],
+  [("In-house marketing team", "Rs 1,50,000 - 5,00,000+/month"), ("Large Indian agencies", "Rs 1,80,000 - 4,00,000+/month")],
+  "Custom plans are priced on the number of locations, channels and ad budget, with a fixed monthly fee agreed in writing before we start."),
+}
 
 P = {}
 
@@ -191,6 +245,7 @@ OVERVIEW = f"""<html><body>
 ], ("Service", "Price", "Delivery"))}
 <p>All monthly plans: 3-month minimum, billed monthly in advance, GST extra if applicable. Ad spend paid directly by you to Meta/Google.</p>
 <p><b>Founding-client offer:</b> the first 5 clients get 30% off for the first 3 months in return for an honest review and a short video testimonial.</p>
+{APPROACH}
 {CONTACT}
 </body></html>"""
 
