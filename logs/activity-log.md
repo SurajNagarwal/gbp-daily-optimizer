@@ -1,0 +1,10 @@
+# Activity log
+
+## 2026-12-12 (setup run)
+- Manager access accepted for sngchartlab@gmail.com.
+- Description rewritten (removed the old "Sales Funnel Marketing Agency" name) - pending Google review.
+- Categories added: Internet marketing service, Marketing consultant - pending review.
+- Service descriptions added: Social media marketing, Search engine optimisation, Digital marketing.
+- Post published: free local visibility audit (Rohini, Pitampura, Shalimar Bagh, Paschim Vihar) - pending review.
+- Issue: phone 087504 97458 and SMS chat link show "Not approved" (misrepresentation policy). Not resubmitted.
+- Issue: profile postcode is 110083; Rohini Sector 21 is normally 110086 (Maps shows 110086). Owner to confirm.
